@@ -1,0 +1,1 @@
+print("Hello Everyone!\nMy name is Sudharsan.\nI am from Trichy.\nI am interested in Generative AI and Artificial Intelligence.\nMy goal is to become a successful Software Developer.\nThank You!")
